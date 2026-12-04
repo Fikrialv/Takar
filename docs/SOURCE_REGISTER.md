@@ -1,0 +1,1 @@
+CASC_MASTER_PROMPT_CLAUDE_v1.2.md, 4 December 2026. Original source PDF not available. Gemini pricing https://ai.google.dev/gemini-api/docs/pricing; Supabase RLS https://supabase.com/docs/guides/database/postgres/row-level-security; Data API https://supabase.com/docs/guides/api; accessed 4 December 2026. Original SVG, no third-party image/font assets.

@@ -1,0 +1,74 @@
+
+> casc-takar@0.1.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: fixture: profit, margin, cash gap and capacity
+ok 1 - fixture: profit, margin, cash gap and capacity
+  ---
+  duration_ms: 0.839772
+  type: 'test'
+  ...
+# Subtest: cash and capacity adequate
+ok 2 - cash and capacity adequate
+  ---
+  duration_ms: 0.998973
+  type: 'test'
+  ...
+# Subtest: missing costs invalid
+ok 3 - missing costs invalid
+  ---
+  duration_ms: 0.237149
+  type: 'test'
+  ...
+# Subtest: invalid quantities and DP rejected
+ok 4 - invalid quantities and DP rejected
+  ---
+  duration_ms: 0.220424
+  type: 'test'
+  ...
+# Subtest: unconfirmed external capacity flagged
+ok 5 - unconfirmed external capacity flagged
+  ---
+  duration_ms: 0.11875
+  type: 'test'
+  ...
+# Subtest: CSV quoted comma and escaped quotes round trip
+ok 6 - CSV quoted comma and escaped quotes round trip
+  ---
+  duration_ms: 1.292948
+  type: 'test'
+  ...
+# Subtest: CSV header and shape invalid rejected
+ok 7 - CSV header and shape invalid rejected
+  ---
+  duration_ms: 0.398564
+  type: 'test'
+  ...
+# Subtest: CSV formula escaped
+ok 8 - CSV formula escaped
+  ---
+  duration_ms: 0.283459
+  type: 'test'
+  ...
+# Subtest: Gemini disabled and arbitrary payload refused
+ok 9 - Gemini disabled and arbitrary payload refused
+  ---
+  duration_ms: 0.396981
+  type: 'test'
+  ...
+# Subtest: Gemini mock success and provider error
+ok 10 - Gemini mock success and provider error
+  ---
+  duration_ms: 0.880583
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 63.565707

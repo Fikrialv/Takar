@@ -1,0 +1,4 @@
+/ 200
+/demo 200
+/src/app.mjs 200
+/.env 404

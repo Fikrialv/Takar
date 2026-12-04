@@ -1,0 +1,1 @@
+import {execFileSync} from 'node:child_process';import {readdirSync} from 'node:fs';for(let folder of ['.','src','integrations','tests','supabase'])for(let f of readdirSync(folder).filter(v=>v.endsWith('.mjs')))execFileSync(process.execPath,['--check',`${folder}/${f}`],{stdio:'inherit'});console.log('Syntax checks passed');

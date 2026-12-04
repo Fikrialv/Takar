@@ -1,0 +1,1 @@
+import {mkdir,cp,rm} from 'node:fs/promises';await rm('dist',{recursive:true,force:true});await mkdir('dist/src',{recursive:true});for(const x of ['index.html','mark.svg','src/app.mjs','src/config.mjs','src/engine.mjs','src/csv.mjs','src/style.css'])await cp(x,'dist/'+x);console.log('Build: dist ready (static ES modules)');

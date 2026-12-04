@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "base": 5600000,
+  "out": 0,
+  "total": 5600000,
+  "revenue": 10000000,
+  "profit": 4400000,
+  "margin": 44,
+  "deposit": 5000000,
+  "required": 600000,
+  "gap": 0,
+  "capacityGap": 0,
+  "feasible": true
+}

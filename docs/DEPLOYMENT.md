@@ -1,0 +1,1 @@
+Static build: npm ci; npm run build; output dist. Vercel framework Other, direct /demo rewrite. No public server AI endpoint. Verify Vercel plan eligibility and obtain approval before deployment. Do not configure private keys in browser or dist.

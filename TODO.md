@@ -1,0 +1,11 @@
+# Status
+- [x] Independent local project and deterministic seed engine
+- [x] Landing and editable demo with CSV/JSON/print actions
+- [x] Rule-based Copilot, mock Gemini adapter
+- [x] Draft Supabase owner RLS schema and local CLI
+- [x] Unit tests, syntax check, static build
+- [ ] Full browser E2E, responsive and visual QA (blocked)
+- [ ] Full master prompt gates, accessibility review, product-specific workflow refinements
+- [ ] React/TypeScript/Vite migration if required
+- [ ] Live Gemini and Supabase integration after explicit approval
+- [ ] GitHub push and Vercel deploy after approval

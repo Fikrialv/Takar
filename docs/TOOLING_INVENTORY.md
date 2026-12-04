@@ -1,0 +1,1 @@
+Node 22.16.0, npm 10.9.2, Python Playwright, Chromium available. Npm registry EAI_AGAIN; React/TypeScript/Vite/Lucide/shadcn/Vitest not installed. Equivalent native ES modules/custom CSS/node:test; no typecheck. Original SVG, system fonts. Design reference resources from prompt are reference-only; no installation or fresh individual visual audit.

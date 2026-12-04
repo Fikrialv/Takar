@@ -1,0 +1,2 @@
+ref,quantity,price,material,labor,overhead,extra,outsourced,dp,cash,capacity,external,deadline,threshold
+TK-DUMMY-001,200,50000,18000,7000,3000,0,0,50,1000000,250,0,2027-01-20,25

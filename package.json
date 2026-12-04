@@ -1,0 +1,13 @@
+{
+  "name": "casc-takar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node build.mjs",
+    "lint": "node check.mjs",
+    "preview": "node server.mjs --dist"
+  }
+}
